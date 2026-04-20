@@ -30,4 +30,4 @@
 
 * **Version changes:** [Semantic Versioning](https://semver.org/)
 
-* **Indentation:** Very simple. Where do the curly brackets go? How many spaces is a tab? Tabs or spaces? There is a standard. Make sure the standard is follow across the code
+* **Indentation:** Very simple. Where do the curly brackets go? How many spaces is a tab? Tabs or spaces? There is a standard. Make sure the standard is follow across the code.
