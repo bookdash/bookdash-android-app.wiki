@@ -28,6 +28,6 @@
 
 * **Code cohesion:** A common problem that people face is "where do I put this method/constant?". The answer is always "where it belongs". But where does it belong? A good rule of thumb is "where the knowledge is". So the data and the operations should be sitting close together. If you see that there is data very far away from where the data is operated, that is a code smell. 
 
-* **Version changes:** Major, minor, patch. You know the drill: Major === breaking changes. Minor === new functionality. Patches === fixes and small improvements. If we are not following that, we are not doing it right. 
+* **Version changes:** [Semantic Versioning](https://semver.org/)
 
 * **Indentation:** Very simple. Where do the curly brackets go? How many spaces is a tab? Tabs or spaces? There is a standard. Make sure the standard is follow across the code
